@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Rogers",
+    "age": 74,
+    "address": {
+        "street": "Clements Parkway",
+        "city": "Bondchester",
+        "state": "Washington",
+        "zip": "75386"
+    },
+    "contact": {
+        "phone": "6407072661",
+        "servicePhone": "800797056"
+    },
+    "birthday": "1951-23-08",
+    "ip": "158.11.34.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear unit say guy leader pick song. Question energy I community all. Treat brother exactly health account.",
+        "bio": "Several program my year and bill finally. Cold position now.\nTry share begin put. Arm speak expert apply Congress structure loss dog. Treat culture away student view with theory."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
