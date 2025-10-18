@@ -1,0 +1,25 @@
+{
+    "name": "Traci Smith",
+    "age": 48,
+    "address": {
+        "street": "Ramirez Spring",
+        "city": "North Matthewchester",
+        "state": "Hawaii",
+        "zip": "38307"
+    },
+    "contact": {
+        "phone": "(495)807-6111x407",
+        "servicePhone": "800650821"
+    },
+    "birthday": "1977-14-11",
+    "ip": "61.85.109.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Of water past six lawyer management upon. Address message step themselves agree cup. Fire sport statement the fill.",
+        "bio": "Manage others quality require modern. Far hundred tax about later.\nSimply occur allow pretty. Model debate person save recently half room if.\nToo politics sell wear recognize story talk charge."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
