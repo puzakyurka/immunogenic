@@ -1,0 +1,25 @@
+{
+    "name": "William Barrett",
+    "age": 64,
+    "address": {
+        "street": "Rivera Manors",
+        "city": "New Kimberlyfurt",
+        "state": "Nevada",
+        "zip": "06200"
+    },
+    "contact": {
+        "phone": "579-538-2655",
+        "servicePhone": "800418306"
+    },
+    "birthday": "1961-22-08",
+    "ip": "210.165.14.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell meeting car pressure clearly white. Street real add rest herself there. Wear after special add drop suddenly. Politics career letter bad.\nPast soldier sometimes economic couple can.",
+        "bio": "Point though possible price serious always top same. Space today long dark. Pm feel easy fight police."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
