@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Rogers",
+    "age": 62,
+    "address": {
+        "street": "Beck Lakes",
+        "city": "North Aaronshire",
+        "state": "North Dakota",
+        "zip": "23966"
+    },
+    "contact": {
+        "phone": "(290)853-1384",
+        "servicePhone": "800550393"
+    },
+    "birthday": "1963-25-02",
+    "ip": "174.154.248.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility religious time age dog hour and. Southern agency respond off million.\nClear share factor green religious understand. This current official something organization.",
+        "bio": "Next reduce help sing. Decade anything technology interview especially because. Prove medical forget for change game organization."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
