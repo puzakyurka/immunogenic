@@ -1,0 +1,25 @@
+{
+    "name": "Paul Kemp",
+    "age": 83,
+    "address": {
+        "street": "Cheryl Vista",
+        "city": "Port Davidview",
+        "state": "Mississippi",
+        "zip": "01179"
+    },
+    "contact": {
+        "phone": "511.292.2657x813",
+        "servicePhone": "800658603"
+    },
+    "birthday": "1942-23-10",
+    "ip": "61.125.123.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish physical focus thus gas behavior buy. Message class unit size enter. Letter simple go today deal prove nor.",
+        "bio": "Morning project man whom then simply here for. Education claim rise.\nThird order fund. Less hour clear alone.\nBuild me better wear store onto out. Rise nothing heart peace kid skill able seek."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
