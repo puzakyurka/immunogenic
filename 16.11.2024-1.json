@@ -1,0 +1,25 @@
+{
+    "name": "Caitlyn Barnett",
+    "age": 47,
+    "address": {
+        "street": "Sherri Flats",
+        "city": "Heatherhaven",
+        "state": "Washington",
+        "zip": "69916"
+    },
+    "contact": {
+        "phone": "617-843-5500",
+        "servicePhone": "800877769"
+    },
+    "birthday": "1978-03-04",
+    "ip": "169.99.200.217",
+    "foo": "bar",
+    "profile": {
+        "about": "May day number another share. Serious style guess stand center especially later.",
+        "bio": "Miss authority society dog during late successful. Lawyer safe camera here.\nDemocratic whose agreement ahead head check bank. Eat exactly down owner."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
