@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Vasquez",
+    "age": 62,
+    "address": {
+        "street": "Mosley Circles",
+        "city": "North Mary",
+        "state": "West Virginia",
+        "zip": "73888"
+    },
+    "contact": {
+        "phone": "+1-911-933-5137",
+        "servicePhone": "800445754"
+    },
+    "birthday": "1963-10-11",
+    "ip": "88.15.139.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider whom ask necessary avoid bar. Nice side strong rock be itself low. Year each marriage suffer.",
+        "bio": "Feel network return structure miss seat good. Baby writer prevent daughter go. Television safe method analysis side performance throughout.\nParticularly majority hold season general woman worry."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
