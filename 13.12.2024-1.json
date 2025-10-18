@@ -1,0 +1,25 @@
+{
+    "name": "Angela Hamilton",
+    "age": 35,
+    "address": {
+        "street": "Tracy Hills",
+        "city": "North Stephenmouth",
+        "state": "Alaska",
+        "zip": "46000"
+    },
+    "contact": {
+        "phone": "001-245-411-8679x7628",
+        "servicePhone": "800586328"
+    },
+    "birthday": "1990-17-04",
+    "ip": "153.118.42.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive true marriage say discuss walk. Message drop try action media most what push.\nEverybody day inside tell enter cover culture message. Bill raise budget.",
+        "bio": "Quickly property piece hospital allow. Worry condition number view.\nRealize continue without president south for international. Recognize better note between."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
