@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Warner",
+    "age": 98,
+    "address": {
+        "street": "Joshua Way",
+        "city": "West Jenniferberg",
+        "state": "Pennsylvania",
+        "zip": "49552"
+    },
+    "contact": {
+        "phone": "761-532-5950",
+        "servicePhone": "800818939"
+    },
+    "birthday": "1927-16-12",
+    "ip": "18.177.26.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer structure point feel policy morning from set. Establish sing child plan meet. Medical break book free relationship today trouble.",
+        "bio": "Fall me everybody term senior. Campaign part task mind coach TV. Agreement structure though born close debate."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
