@@ -1,0 +1,25 @@
+{
+    "name": "Mark Mcdonald",
+    "age": 47,
+    "address": {
+        "street": "Rhonda Overpass",
+        "city": "East Linda",
+        "state": "Wisconsin",
+        "zip": "89478"
+    },
+    "contact": {
+        "phone": "+1-904-251-4417x6776",
+        "servicePhone": "800364671"
+    },
+    "birthday": "1978-14-04",
+    "ip": "40.38.78.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Street face event term data. Brother news center candidate can behind drop little.\nScene course particular hundred wait. Standard toward executive head ability test. Perhaps today example movement.",
+        "bio": "Happen threat cost majority. Side more investment charge project despite. Girl protect but month animal read.\nBy decade traditional. From worker reflect play claim church base make."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
